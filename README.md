@@ -1,4 +1,7 @@
-<img src="./profile-black-gold.webp" width="100%" alt="smile.sun。我是 xin。从写单片机、画电路，到做通信协议和桌面工具，也折腾过一点边缘 AI。 把项目放出来，是希望我踩过的坑能帮别人少踩一点。也想认识些同样爱折腾的朋友，有空来聊聊。">
+<picture>
+  <source media="(max-width: 767px)" srcset="./profile-bio-mobile.webp">
+  <img src="./profile-bio-desktop.webp" width="100%" alt="你好，我是xin，一个来自中国的学生，最不擅长硬件哈哈😓从嵌入式项目到通讯协议到上位机工具，再到边缘AI与视觉，我一直在学习创造，喜欢全链路全独自一人思考解决，我曾立志于帮助其他人，那些曾和我一样有过各种各样困扰的人，我的每个项目都会开源，希望能帮助到你，或对你有些启发，喜欢就点个star⭐&#10;加油陌生人">
+</picture>
 
 ### 项目
 
