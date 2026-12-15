@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="94" viewBox="0 0 468 94">
+<title>smile.sun</title>
+<rect x="0.5" y="0.5" width="467" height="93" rx="10" fill="#182e51" stroke="#4c6e9e"/>
+<path d="M10 4H458" stroke="#ebc984" stroke-width="3" stroke-linecap="round"/>
+<circle cx="25" cy="38" r="3" fill="#ebc984"/>
+<text x="39" y="48" font-family="DejaVu Sans Mono,monospace" font-weight="bold" font-size="28" fill="#fff3d9">smile.sun</text>
+<path d="M25 65H443" stroke="#537198" stroke-width="1"/>
+<text x="25" y="81" font-family="DejaVu Sans Mono,monospace" font-size="10" letter-spacing="1.6" fill="#d9e6ff">HARDWARE / SOFTWARE / OPEN SOURCE</text>
+</svg>
